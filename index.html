@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김용덕 | 자기소개 포트폴리오</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 사이트 상단: 로고, 메뉴, 버튼(다크 모드·햄버거) -->
+  <header>
+    <a href="#hero" class="logo">김용덕</a>
+    <nav id="main-nav" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="다크 모드 전환" aria-pressed="false">🌙 다크</button>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="메뉴 열기" aria-controls="main-nav" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: 인사말과 행동 유도 버튼 -->
+    <section id="hero">
+      <h1 class="greeting-title">안녕하세요</h1>
+      <p>AI와 웹 개발을 공부하고 있는 김용덕입니다.</p>
+      <p class="hero-buttons">
+        <a href="#projects" class="btn">프로젝트 보기</a>
+        <a href="#contact" class="btn">연락하기</a>
+      </p>
+    </section>
+
+    <!-- About: 자기소개와 프로필 이미지 -->
+    <section id="about">
+      <h2>About</h2>
+      <img src="images/profile.svg" alt="김용덕의 프로필 이미지 (사람 모양 자리표시 일러스트)" width="240" height="240">
+      <p>안녕하세요, 김용덕입니다. AI를 활용한 애플리케이션 개발로, 머릿속으로만 생각해 왔던 것들을 직접 만들어 이루려고 합니다. 이제 막 시작한 초보지만, 하나씩 만들어 가며 배우고 있습니다.</p>
+      <p>산업공학(Industrial Engineering)과 소프트웨어공학(Software Engineering)을 전공했고, ERP/MES 설계와 구축, 운영 컨설팅을 해 왔습니다.</p>
+    </section>
+
+    <!-- Skills: 기술 스택 목록 -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git / GitHub</li>
+      </ul>
+    </section>
+
+    <!-- Projects: js/main.js가 GitHub API 결과(로딩/카드/빈 상태/오류)를 이 안에 그림 -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="project-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Contact: 문의 폼 (label의 for와 입력칸의 id를 맞춤) -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- novalidate: 브라우저 기본 검증창을 끄고, js/main.js의 직접 만든 검증을 사용 -->
+      <form id="contact-form" novalidate>
+        <p>
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" aria-describedby="name-error">
+          <span id="name-error" class="error-message" aria-live="polite" hidden></span>
+        </p>
+        <p>
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" aria-describedby="email-error">
+          <span id="email-error" class="error-message" aria-live="polite" hidden></span>
+        </p>
+        <p>
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+          <span id="message-error" class="error-message" aria-live="polite" hidden></span>
+        </p>
+        <button type="submit">보내기</button>
+      </form>
+      <!-- 제출 성공 시 JS가 보여 주는 메시지 -->
+      <p id="form-success" class="form-success" role="status" hidden></p>
+    </section>
+  </main>
+
+  <!-- 저작권과 소셜 링크 -->
+  <footer>
+    <p>&copy; 2026 김용덕</p>
+    <ul>
+      <li><a href="https://github.com/yong05610" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </footer>
+
+  <!-- 맨 위로 가기: 스크롤을 내리면 JS가 나타나게 함 -->
+  <button type="button" id="scroll-top" class="scroll-top" aria-label="맨 위로 가기">↑</button>
+</body>
+</html>
