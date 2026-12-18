@@ -72,8 +72,8 @@ anchorLinks.forEach((link) => {
       return;
     }
     event.preventDefault(); // 기본 '순간 이동'을 막고 직접 부드럽게 이동시킨다.
-    target.scrollIntoView({ behavior: 'smooth' });
     setMenuOpen(false);
+    target.scrollIntoView({ behavior: 'smooth' });
   });
 });
 
