@@ -7,11 +7,15 @@
 
 ## 스크린샷
 
-| 데스크톱 | 모바일 (375px) | 다크 모드 |
+| 데스크톱 | 모바일 | 다크 모드 |
 | --- | --- | --- |
-| ![데스크톱 화면](images/screenshot-desktop.png) | ![모바일 화면](images/screenshot-mobile.png) | ![다크 모드 화면](images/screenshot-dark.png) |
+| ![데스크톱: Hero 화면](images/screenshot-desktop.png) | ![모바일: About 화면](images/screenshot-mobile.png) | ![다크 모드: Hero 화면](images/screenshot-dark.png) |
 
-> 스크린샷 파일 3개(`images/screenshot-desktop.png`, `images/screenshot-mobile.png`, `images/screenshot-dark.png`)를 직접 찍어 `images/` 폴더에 넣으면 위 표에 나타납니다.
+### 더 보기
+
+| Projects (GitHub API 카드) | Contact (문의 폼) | 다크 모드 Projects |
+| --- | --- | --- |
+| ![데스크톱: Skills와 Projects 카드 목록](images/screenshot-desktop-projects.png) | ![데스크톱: Contact 문의 폼](images/screenshot-desktop-contact.png) | ![다크 모드: Skills와 Projects 카드 목록](images/screenshot-dark-projects.png) |
 
 ## 사용 기술
 - HTML5 (시맨틱 태그: `header`, `nav`, `main`, `section`, `article`, `footer`)
