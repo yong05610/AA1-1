@@ -2,8 +2,8 @@
 
 순수 HTML, CSS, JavaScript만으로 만든 반응형 자기소개 웹페이지입니다. 외부 라이브러리 없이, "사용자 이벤트 → 상태 변경 → 화면 업데이트" 흐름을 직접 구현하는 것이 목표입니다.
 
-- 배포 URL: 배포 후 입력
-- GitHub 저장소: https://github.com/yong05610 (저장소 주소는 push 후 입력)
+- 배포 URL: https://yong05610.github.io/AA1-1/
+- GitHub 저장소: https://github.com/yong05610/AA1-1
 
 ## 스크린샷
 
